@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146" height="42" viewBox="0 0 146 42" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn</title><desc id="desc">LinkedIn</desc>
+<defs>
+<style>
+@keyframes glow {0%,100%{opacity:.36}50%{opacity:1}}
+@keyframes turn {from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes typecursor {0%,42%{opacity:1}60%,90%{opacity:.18}100%{opacity:1}}
+@keyframes trace {0%{stroke-dashoffset:18;opacity:0}12%{opacity:.96}83%{opacity:.96}100%{stroke-dashoffset:-100;opacity:0}}
+.pulse{animation:glow 4s ease-in-out infinite}
+.caret{animation:typecursor 2.2s ease-in-out infinite}
+.orbit{animation:turn 27s linear infinite}
+.trace{animation:trace 7.2s linear infinite;stroke-dasharray:15 85}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+
+<linearGradient id="matte" x2="1" y2=".6"><stop stop-color="#171416"/><stop offset=".50" stop-color="#1d1013"/><stop offset="1" stop-color="#420e14"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#ff4d53"/><stop offset=".53" stop-color="#9c2738"/><stop offset="1" stop-color="#3c1822"/></linearGradient>
+<radialGradient id="lamp" cx=".59" cy=".42" r=".72"><stop stop-color="#aa1b25"/><stop offset=".45" stop-color="#63151c"/><stop offset="1" stop-color="#1a1014"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#160e12" stop-opacity="0"/><stop offset=".42" stop-color="#170f13" stop-opacity=".02"/><stop offset="1" stop-color="#170d13" stop-opacity=".96"/></linearGradient>
+<linearGradient id="runner"><stop stop-color="#792238" stop-opacity="0"/><stop offset=".83" stop-color="#fb435d"/><stop offset="1" stop-color="#ffd4bb"/></linearGradient>
+<pattern id="grid32" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cc6370" stroke-opacity=".13" stroke-width=".8"/></pattern>
+
+<clipPath id="frame"><rect width="146" height="42" rx="0"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="1" y="1" width="144" height="40" rx="7" fill="#25131b" stroke="#8a424f"/>
+<g transform="translate(9 8)"><text x="4" y="21" font-family="Arial,sans-serif" font-weight="bold" font-size="23" fill="#ffd9d2">in</text></g>
+<text x="48" y="27" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" text-anchor="start" fill="#fff4e9" class="" >LinkedIn</text>
+</g>
+</svg>

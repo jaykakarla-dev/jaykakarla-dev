@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "kineta",
+    "title": "KINETA Storefront",
+    "category": "Commerce app",
+    "image": "store.webp",
+    "window": "Storefront",
+    "url": "https://github.com/jaykakarla-dev/kineta-storefront#readme",
+    "action": "Open source & setup",
+    "summary": "A desk-accessory store that follows an order from the first product click through checkout and tracking.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Express",
+      "SQLite"
+    ],
+    "stages": [
+      "Catalogue",
+      "Checkout",
+      "Tracking"
+    ],
+    "detail": "Shoppers can choose products, apply a promotion, and look up an order. The React storefront talks to an Express API. SQLite stores orders, and the admin view supports order management."
+  },
+  {
+    "slug": "hardware",
+    "title": "Furniture Hardware",
+    "category": "Client website",
+    "image": "hardware.webp",
+    "window": "Jubilant International",
+    "url": "https://jubilantinternational.com/",
+    "action": "Visit catalogue",
+    "summary": "A showroom catalogue for Jubilant International, where buyers can explore furniture fittings and architectural hardware.",
+    "stack": [
+      "Product catalogue",
+      "Web development"
+    ],
+    "stages": [
+      "Browse",
+      "Category",
+      "Product"
+    ],
+    "detail": "Buyers can start with a product family, explore hardware and fittings, and find the showroom’s contact information. My work at Jubilant also covers website support and ERP workflows."
+  },
+  {
+    "slug": "estimator",
+    "title": "Website & Software Estimator",
+    "category": "Falconova planning tools",
+    "image": "estimate.webp",
+    "window": "Website estimates",
+    "url": "https://falconova.com/website-pricing",
+    "action": "Open estimator",
+    "summary": "A guided estimate that shows how site features, hosting, and design choices affect a project budget.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Scoping"
+    ],
+    "stages": [
+      "Project type",
+      "Options",
+      "Estimate"
+    ],
+    "detail": "Start with a website, full-stack app, e-commerce site, or ERP. Adjust the services and review an indicative price range before discussing the build."
+  },
+  {
+    "slug": "roi",
+    "title": "Marketing ROI Calculator",
+    "category": "Falconova planning tools",
+    "image": "roi.webp",
+    "window": "Campaign planning",
+    "url": "https://falconova.com/roi",
+    "action": "Try calculator",
+    "summary": "A campaign planner for comparing spend, traffic assumptions, and a projected three-month return.",
+    "stack": [
+      "Next.js",
+      "Scenario modelling"
+    ],
+    "stages": [
+      "Budget",
+      "Traffic",
+      "Forecast"
+    ],
+    "detail": "Use a campaign budget and service mix to explore an illustrative three-month scenario. The forecast makes assumptions visible so a team can discuss them before committing spend."
+  },
+  {
+    "slug": "falconova",
+    "title": "Falconova Studio",
+    "category": "Company platform",
+    "image": "studio.webp",
+    "window": "Falconova.com",
+    "url": "https://falconova.com/",
+    "action": "Visit Falconova",
+    "summary": "The public home of my software, AI, and creative practice, from the first service brief to a project enquiry.",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript"
+    ],
+    "stages": [
+      "Services",
+      "Planning",
+      "Enquiry"
+    ],
+    "detail": "Visitors can explore the service catalogue, use the planning tools, and reach the team with a brief. Software development, marketing, and creative services share one starting point."
+  }
+]
