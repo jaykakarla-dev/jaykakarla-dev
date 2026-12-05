@@ -101,8 +101,9 @@ def build_readme(projects, data):
         alt = p.title + ". " + p.summary + " " + ", ".join(p.stack) + ". " + p.action + "."
         content.extend(
             [
-                f'<a id="case-{p.slug}" name="case-{p.slug}"></a>\n'
-                + picture("project-" + p.slug, alt, p.url),
+                f'<div>\n<a id="case-{p.slug}" name="case-{p.slug}"></a>\n'
+                + picture("project-" + p.slug, alt, p.url)
+                + "\n</div>",
                 disclosure(
                     p.title + " · project notes",
                     f'<p>{escape(p.detail)}</p>\n<p><a href="{escape(p.url, quote=True)}">{escape(p.action)} →</a></p>',

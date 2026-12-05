@@ -52,6 +52,7 @@
 
 </details>
 
+<div>
 <a id="case-kineta" name="case-kineta"></a>
 <a href="https://github.com/jaykakarla-dev/kineta-storefront#readme">
 <picture>
@@ -61,6 +62,7 @@
   <img src="./assets/studio/project-kineta.svg" width="100%" alt="KINETA Storefront. A desk-accessory store that follows an order from the first product click through checkout and tracking. React, TypeScript, Express, SQLite. Open source &amp; setup.">
 </picture>
 </a>
+</div>
 
 <details>
 <summary>KINETA Storefront · project notes</summary>
@@ -70,6 +72,7 @@
 
 </details>
 
+<div>
 <a id="case-hardware" name="case-hardware"></a>
 <a href="https://jubilantinternational.com/">
 <picture>
@@ -79,6 +82,7 @@
   <img src="./assets/studio/project-hardware.svg" width="100%" alt="Furniture Hardware. A showroom catalogue for Jubilant International, where buyers can explore furniture fittings and architectural hardware. Product catalogue, Web development. Visit catalogue.">
 </picture>
 </a>
+</div>
 
 <details>
 <summary>Furniture Hardware · project notes</summary>
@@ -88,6 +92,7 @@
 
 </details>
 
+<div>
 <a id="case-estimator" name="case-estimator"></a>
 <a href="https://falconova.com/website-pricing">
 <picture>
@@ -97,6 +102,7 @@
   <img src="./assets/studio/project-estimator.svg" width="100%" alt="Website &amp; Software Estimator. A guided estimate that shows how site features, hosting, and design choices affect a project budget. Next.js, TypeScript, Scoping. Open estimator.">
 </picture>
 </a>
+</div>
 
 <details>
 <summary>Website &amp; Software Estimator · project notes</summary>
@@ -106,6 +112,7 @@
 
 </details>
 
+<div>
 <a id="case-roi" name="case-roi"></a>
 <a href="https://falconova.com/roi">
 <picture>
@@ -115,6 +122,7 @@
   <img src="./assets/studio/project-roi.svg" width="100%" alt="Marketing ROI Calculator. A campaign planner for comparing spend, traffic assumptions, and a projected three-month return. Next.js, Scenario modelling. Try calculator.">
 </picture>
 </a>
+</div>
 
 <details>
 <summary>Marketing ROI Calculator · project notes</summary>
@@ -124,6 +132,7 @@
 
 </details>
 
+<div>
 <a id="case-falconova" name="case-falconova"></a>
 <a href="https://falconova.com/">
 <picture>
@@ -133,6 +142,7 @@
   <img src="./assets/studio/project-falconova.svg" width="100%" alt="Falconova Studio. The public home of my software, AI, and creative practice, from the first service brief to a project enquiry. Next.js, React, TypeScript. Visit Falconova.">
 </picture>
 </a>
+</div>
 
 <details>
 <summary>Falconova Studio · project notes</summary>
