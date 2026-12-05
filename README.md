@@ -1,6 +1,6 @@
 ![Jay Kakarla — Business software](./profile-cover.jpg)
 
-I build software at **Falconova Solutions** for the people who make a sale, send the invoice, and close the books. When a customer returns half an order, I want the salesperson and the accountant to be able to see exactly what changed.
+I build software at **Falconova.com** for the people who make a sale, send the invoice, and close the books. When a customer returns half an order, I want the salesperson and the accountant to be able to see exactly what changed.
 
 ## What I work on
 
@@ -15,4 +15,4 @@ I build software at **Falconova Solutions** for the people who make a sale, send
 Who uses it, what they can do with it, and one detail worth exploring.
 -->
 
-[Browse my repositories](https://github.com/jaykakarla-dev?tab=repositories) · [Falconova Solutions](https://falconova.com/)
+[Browse my standalone repositories](https://github.com/jaykakarla-dev?tab=repositories&type=source) · [Falconova.com](https://falconova.com/)
