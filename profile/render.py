@@ -75,8 +75,10 @@ def disclosure(summary, html):
 
 
 def project_index(projects):
+    # GitHub prefixes custom block IDs in its rendered HTML. The profile page
+    # needs that exact fragment so a jump scrolls to the top of the artwork.
     items = [
-        f'<li><a href="#case-{p.slug}">{escape(p.title)}</a> · {escape(p.category)}</li>' for p in projects
+        f'<li><a href="#user-content-case-{p.slug}">{escape(p.title)}</a> · {escape(p.category)}</li>' for p in projects
     ]
     return disclosure(f"Project index · {len(projects)} entries", "<ul>\n" + "\n".join(items) + "\n</ul>")
 
@@ -101,7 +103,7 @@ def build_readme(projects, data):
         alt = p.title + ". " + p.summary + " " + ", ".join(p.stack) + ". " + p.action + "."
         content.extend(
             [
-                f'<div>\n<a id="case-{p.slug}" name="case-{p.slug}"></a>\n'
+                f'<div id="case-{p.slug}">\n'
                 + picture("project-" + p.slug, alt, p.url)
                 + "\n</div>",
                 disclosure(

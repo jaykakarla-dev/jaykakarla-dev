@@ -43,17 +43,16 @@
 <summary>Project index · 5 entries</summary>
 
 <ul>
-<li><a href="#case-kineta">KINETA Storefront</a> · Commerce app</li>
-<li><a href="#case-hardware">Furniture Hardware</a> · Client website</li>
-<li><a href="#case-estimator">Website &amp; Software Estimator</a> · Falconova planning tools</li>
-<li><a href="#case-roi">Marketing ROI Calculator</a> · Falconova planning tools</li>
-<li><a href="#case-falconova">Falconova Studio</a> · Company platform</li>
+<li><a href="#user-content-case-kineta">KINETA Storefront</a> · Commerce app</li>
+<li><a href="#user-content-case-hardware">Furniture Hardware</a> · Client website</li>
+<li><a href="#user-content-case-estimator">Website &amp; Software Estimator</a> · Falconova planning tools</li>
+<li><a href="#user-content-case-roi">Marketing ROI Calculator</a> · Falconova planning tools</li>
+<li><a href="#user-content-case-falconova">Falconova Studio</a> · Company platform</li>
 </ul>
 
 </details>
 
-<div>
-<a id="case-kineta" name="case-kineta"></a>
+<div id="case-kineta">
 <a href="https://github.com/jaykakarla-dev/kineta-storefront#readme">
 <picture>
   <source media="(max-width: 980px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/assets/studio/project-kineta-mobile-still.svg">
@@ -72,8 +71,7 @@
 
 </details>
 
-<div>
-<a id="case-hardware" name="case-hardware"></a>
+<div id="case-hardware">
 <a href="https://jubilantinternational.com/">
 <picture>
   <source media="(max-width: 980px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/assets/studio/project-hardware-mobile-still.svg">
@@ -92,8 +90,7 @@
 
 </details>
 
-<div>
-<a id="case-estimator" name="case-estimator"></a>
+<div id="case-estimator">
 <a href="https://falconova.com/website-pricing">
 <picture>
   <source media="(max-width: 980px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/assets/studio/project-estimator-mobile-still.svg">
@@ -112,8 +109,7 @@
 
 </details>
 
-<div>
-<a id="case-roi" name="case-roi"></a>
+<div id="case-roi">
 <a href="https://falconova.com/roi">
 <picture>
   <source media="(max-width: 980px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/assets/studio/project-roi-mobile-still.svg">
@@ -132,8 +128,7 @@
 
 </details>
 
-<div>
-<a id="case-falconova" name="case-falconova"></a>
+<div id="case-falconova">
 <a href="https://falconova.com/">
 <picture>
   <source media="(max-width: 980px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/assets/studio/project-falconova-mobile-still.svg">
