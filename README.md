@@ -1,12 +1,12 @@
 <p><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/jay-cover.png"><img src="docs/assets/readme/jay-cover.png" width="100%" alt="Jay Kakarla — Full-stack Developer. I build business software at Falconova Solutions, from sales and billing systems to tools that automate everyday work."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/contribution-calendar.png"><img src="docs/assets/readme/contribution-calendar.png" width="100%" alt="Contribution map for 2026, 994 contributions"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/contribution-calendar.png"><img src="docs/assets/readme/contribution-calendar.png" width="100%" alt="Contribution map for 2026, 995 contributions"></picture></p>
 
 <details>
 <summary><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/activity-pulse.png"><img src="docs/assets/readme/activity-pulse.png" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
 
 <p>Contributions per active day · UTC · newest first</p>
-<table><thead><tr><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th><th scope="col">Dec&nbsp;9<br>2026</th><th scope="col">Dec&nbsp;8<br>2026</th><th scope="col">Dec&nbsp;7<br>2026</th></tr></thead><tbody><tr><td align="center">12</td><td align="center">16</td><td align="center">5</td><td align="center">5</td><td align="center">2</td></tr></tbody></table>
+<table><thead><tr><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th><th scope="col">Dec&nbsp;9<br>2026</th><th scope="col">Dec&nbsp;8<br>2026</th><th scope="col">Dec&nbsp;7<br>2026</th></tr></thead><tbody><tr><td align="center">13</td><td align="center">16</td><td align="center">5</td><td align="center">5</td><td align="center">2</td></tr></tbody></table>
 <details><summary>Earlier active dates (24)</summary>
 <details><summary>06 Dec 2026 to 02 Dec 2026</summary>
 <table><thead><tr><th scope="col">Dec&nbsp;6<br>2026</th><th scope="col">Dec&nbsp;5<br>2026</th><th scope="col">Dec&nbsp;4<br>2026</th><th scope="col">Dec&nbsp;3<br>2026</th><th scope="col">Dec&nbsp;2<br>2026</th></tr></thead><tbody><tr><td align="center">5</td><td align="center">18</td><td align="center">7</td><td align="center">4</td><td align="center">4</td></tr></tbody></table>
@@ -25,7 +25,7 @@
 </details>
 </details>
 <details><summary>2026 totals by contribution type</summary>
-<picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/activity-types.png"><img src="docs/assets/readme/activity-types.png" width="100%" alt="Commits: 985, Pull requests: 0, Reviews: 0, Issues opened: 0, Repos created: 5"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/activity-types.png"><img src="docs/assets/readme/activity-types.png" width="100%" alt="Commits: 985, Pull requests: 0, Reviews: 0, Issues opened: 0, Repos created: 6"></picture>
 </details>
 
 </details>
@@ -35,23 +35,22 @@
 
 | Language | Bytes | Bits | Share |
 | --- | ---: | ---: | ---: |
-| PHP | 21,466,792 | 171,734,336 | 59.7774% |
-| JavaScript | 10,772,493 | 86,179,944 | 29.9976% |
-| TypeScript | 2,331,522 | 18,652,176 | 6.4925% |
-| CSS | 997,766 | 7,982,128 | 2.7784% |
-| Python | 92,034 | 736,272 | 0.2563% |
-| HTML | 79,954 | 639,632 | 0.2226% |
-| Java | 75,602 | 604,816 | 0.2105% |
-| Vue | 37,030 | 296,240 | 0.1031% |
-| C# | 20,010 | 160,080 | 0.0557% |
-| Kotlin | 19,505 | 156,040 | 0.0543% |
-| Hack | 6,376 | 51,008 | 0.0178% |
-| SCSS | 5,008 | 40,064 | 0.0139% |
-| Less | 4,477 | 35,816 | 0.0125% |
+| PHP | 21,466,792 | 171,734,336 | 60.6010% |
+| JavaScript | 10,536,486 | 84,291,888 | 29.7446% |
+| TypeScript | 2,133,568 | 17,068,544 | 6.0231% |
+| CSS | 972,581 | 7,780,648 | 2.7456% |
+| HTML | 79,056 | 632,448 | 0.2232% |
+| Java | 75,602 | 604,816 | 0.2134% |
+| Python | 64,493 | 515,944 | 0.1821% |
+| Vue | 37,030 | 296,240 | 0.1045% |
+| C# | 20,010 | 160,080 | 0.0565% |
+| Kotlin | 19,505 | 156,040 | 0.0551% |
+| Hack | 6,376 | 51,008 | 0.0180% |
+| SCSS | 5,008 | 40,064 | 0.0141% |
+| Less | 4,477 | 35,816 | 0.0126% |
 | Dockerfile | 1,886 | 15,088 | 0.0053% |
-| Batchfile | 445 | 3,560 | 0.0012% |
 | PowerShell | 316 | 2,528 | 0.0009% |
-| **Total** | **35,911,216** | **287,289,728** | **100%** |
+| **Total** | **35,423,186** | **283,385,488** | **100%** |
 
 </details>
 
@@ -86,7 +85,6 @@
 <td width="50%" valign="top"><details>
 <summary><picture><source media="(prefers-color-scheme: light)" srcset="docs/assets/readme/light/repo-5e17cb990223b41c.png"><img src="docs/assets/readme/repo-5e17cb990223b41c.png" width="100%" alt="Developer profile"></picture> Project details</summary>
 <p>The portfolio, public activity and code behind this page.</p>
-<p>JavaScript (236,007 bytes), TypeScript (197,954 bytes), Python (27,541 bytes), CSS (25,185 bytes), HTML (898 bytes), Batchfile (445 bytes)</p>
 <p><a href="https://github.com/jaykakarla-dev/jaykakarla-dev">View source on GitHub</a></p></details></td>
 </tr>
 </table>
