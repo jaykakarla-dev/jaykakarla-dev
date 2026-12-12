@@ -1,13 +1,13 @@
 <p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/jay-cover.png?v=5c6388651992a50805f94dc574dcf5c3"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/jay-cover.png?v=de89e3959e698a56a58a87365e98bf05" width="100%" alt="Jay Kakarla — Full-stack Developer. I build business software at Falconova Solutions, from sales and billing systems to tools that automate everyday work."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/contribution-calendar.png?v=1aca8f0756ea0f19e6b7664306b17c54"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/contribution-calendar.png?v=0c6eeba146d46c0dc9a342730b1de969" width="100%" alt="Contribution map for 2026, 996 contributions"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/contribution-calendar.png?v=7cbf79f7ed086c96b60192b87879ce09"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/contribution-calendar.png?v=4bdc2e67ae5fb36031c7124650f3f039" width="100%" alt="Contribution map for 2026, 996 contributions"></picture></p>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-pulse.png?v=ed3ea5c87a01b32b40100ba14d4f2621"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-pulse.png?v=e62017434647aed04df405b225eb9c56" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-pulse.png?v=fd5a7d9d839dcd9dabfc724c27f70795"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-pulse.png?v=c95d264d56b1e52163d1c1e45917fdc6" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
 
 <p>Contributions per active day · UTC · newest first</p>
 <table><thead><tr><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th><th scope="col">Dec&nbsp;9<br>2026</th><th scope="col">Dec&nbsp;8<br>2026</th><th scope="col">Dec&nbsp;7<br>2026</th></tr></thead><tbody><tr><td align="center">14</td><td align="center">16</td><td align="center">5</td><td align="center">5</td><td align="center">2</td></tr></tbody></table>
-<details><summary>Earlier active dates (24)</summary>
+<details><summary>Earlier active dates (23)</summary>
 <details><summary>06 Dec 2026 to 02 Dec 2026</summary>
 <table><thead><tr><th scope="col">Dec&nbsp;6<br>2026</th><th scope="col">Dec&nbsp;5<br>2026</th><th scope="col">Dec&nbsp;4<br>2026</th><th scope="col">Dec&nbsp;3<br>2026</th><th scope="col">Dec&nbsp;2<br>2026</th></tr></thead><tbody><tr><td align="center">5</td><td align="center">18</td><td align="center">7</td><td align="center">4</td><td align="center">4</td></tr></tbody></table>
 </details>
@@ -20,8 +20,8 @@
 <details><summary>20 Nov 2026 to 16 Nov 2026</summary>
 <table><thead><tr><th scope="col">Nov&nbsp;20<br>2026</th><th scope="col">Nov&nbsp;19<br>2026</th><th scope="col">Nov&nbsp;18<br>2026</th><th scope="col">Nov&nbsp;17<br>2026</th><th scope="col">Nov&nbsp;16<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">4</td><td align="center">3</td><td align="center">2</td><td align="center">4</td></tr></tbody></table>
 </details>
-<details><summary>15 Nov 2026 to 12 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;15<br>2026</th><th scope="col">Nov&nbsp;14<br>2026</th><th scope="col">Nov&nbsp;13<br>2026</th><th scope="col">Nov&nbsp;12<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">4</td><td align="center">4</td><td align="center">7</td></tr></tbody></table>
+<details><summary>15 Nov 2026 to 13 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;15<br>2026</th><th scope="col">Nov&nbsp;14<br>2026</th><th scope="col">Nov&nbsp;13<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">4</td><td align="center">4</td></tr></tbody></table>
 </details>
 </details>
 <details><summary>2026 totals by contribution type</summary>
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/language-and-streak.png?v=4fdff7740b7c40b9436c3452e670e712"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/language-and-streak.png?v=9d2ba780fef6663afdd77a64bc3db2a8" width="100%" alt="Language mix and recent contribution streak"></picture> Exact language usage</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/language-and-streak.png?v=fbd69130d74453392f6b02d3bb46fb3f"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/language-and-streak.png?v=555ab39ce0cfc7b923e4c617a9fd4ed5" width="100%" alt="Language mix and recent contribution streak"></picture> Exact language usage</summary>
 
 | Language | Bytes | Bits | Share |
 | --- | ---: | ---: | ---: |
