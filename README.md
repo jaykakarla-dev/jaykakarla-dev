@@ -1,37 +1,37 @@
-<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/jay-cover.png?v=2d8446e41141ecbb975599c59cd00db1"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/jay-cover.png?v=4da2e72fc35fde3f31b3fbb0bb6df228" width="100%" alt="Jay Kakarla — Full-stack Developer. I build business software at Falconova Solutions, from sales and billing systems to tools that automate everyday work."></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/jay-cover.png?v=df4b8c3d79ce8ecd4dbc9e985b14ba82"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/jay-cover.png?v=f27ae819080b4b61addf9a7f4c8b4e3f" width="100%" alt="Jay Kakarla — Full-stack Developer. I build business software at Falconova Solutions, from sales and billing systems to tools that automate everyday work."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/contribution-calendar.png?v=b702caaf84da75c32c1d02966974d66a"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/contribution-calendar.png?v=1fd1b76f410a2eed28434ff274d4d341" width="100%" alt="Contribution map for 2026, 1,008 contributions"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/contribution-calendar.png?v=9dcf978c7d67a25e7fad9bfea1791bb3"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/contribution-calendar.png?v=13e3ce866d8c79913a518a1d96dade4d" width="100%" alt="Contribution map for 2026, 1,031 contributions"></picture></p>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-pulse.png?v=84d283461c170045c97af0f6f369ff8c"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-pulse.png?v=e1d190f45e5b45989deaa6dd75cec3f5" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-pulse.png?v=8b75ea442b5e744206429ea7900fcef5"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-pulse.png?v=f9b8211a2762703b89ab2377c6bbeee3" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
 
 <p>Contributions per active day · UTC · newest first</p>
-<table><thead><tr><th scope="col">Dec&nbsp;13<br>2026</th><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th><th scope="col">Dec&nbsp;9<br>2026</th><th scope="col">Dec&nbsp;8<br>2026</th></tr></thead><tbody><tr><td align="center">12</td><td align="center">14</td><td align="center">16</td><td align="center">5</td><td align="center">5</td></tr></tbody></table>
+<table><thead><tr><th scope="col">Dec&nbsp;14<br>2026</th><th scope="col">Dec&nbsp;13<br>2026</th><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th><th scope="col">Dec&nbsp;9<br>2026</th></tr></thead><tbody><tr><td align="center">11</td><td align="center">24</td><td align="center">14</td><td align="center">16</td><td align="center">5</td></tr></tbody></table>
 <details><summary>Earlier active dates (23)</summary>
-<details><summary>07 Dec 2026 to 03 Dec 2026</summary>
-<table><thead><tr><th scope="col">Dec&nbsp;7<br>2026</th><th scope="col">Dec&nbsp;6<br>2026</th><th scope="col">Dec&nbsp;5<br>2026</th><th scope="col">Dec&nbsp;4<br>2026</th><th scope="col">Dec&nbsp;3<br>2026</th></tr></thead><tbody><tr><td align="center">2</td><td align="center">5</td><td align="center">18</td><td align="center">7</td><td align="center">4</td></tr></tbody></table>
+<details><summary>08 Dec 2026 to 04 Dec 2026</summary>
+<table><thead><tr><th scope="col">Dec&nbsp;8<br>2026</th><th scope="col">Dec&nbsp;7<br>2026</th><th scope="col">Dec&nbsp;6<br>2026</th><th scope="col">Dec&nbsp;5<br>2026</th><th scope="col">Dec&nbsp;4<br>2026</th></tr></thead><tbody><tr><td align="center">5</td><td align="center">2</td><td align="center">5</td><td align="center">18</td><td align="center">7</td></tr></tbody></table>
 </details>
-<details><summary>02 Dec 2026 to 27 Nov 2026</summary>
-<table><thead><tr><th scope="col">Dec&nbsp;2<br>2026</th><th scope="col">Dec&nbsp;1<br>2026</th><th scope="col">Nov&nbsp;30<br>2026</th><th scope="col">Nov&nbsp;29<br>2026</th><th scope="col">Nov&nbsp;27<br>2026</th></tr></thead><tbody><tr><td align="center">4</td><td align="center">2</td><td align="center">1</td><td align="center">3</td><td align="center">6</td></tr></tbody></table>
+<details><summary>03 Dec 2026 to 29 Nov 2026</summary>
+<table><thead><tr><th scope="col">Dec&nbsp;3<br>2026</th><th scope="col">Dec&nbsp;2<br>2026</th><th scope="col">Dec&nbsp;1<br>2026</th><th scope="col">Nov&nbsp;30<br>2026</th><th scope="col">Nov&nbsp;29<br>2026</th></tr></thead><tbody><tr><td align="center">4</td><td align="center">4</td><td align="center">2</td><td align="center">1</td><td align="center">3</td></tr></tbody></table>
 </details>
-<details><summary>26 Nov 2026 to 22 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;26<br>2026</th><th scope="col">Nov&nbsp;25<br>2026</th><th scope="col">Nov&nbsp;24<br>2026</th><th scope="col">Nov&nbsp;23<br>2026</th><th scope="col">Nov&nbsp;22<br>2026</th></tr></thead><tbody><tr><td align="center">4</td><td align="center">1</td><td align="center">7</td><td align="center">3</td><td align="center">3</td></tr></tbody></table>
+<details><summary>27 Nov 2026 to 23 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;27<br>2026</th><th scope="col">Nov&nbsp;26<br>2026</th><th scope="col">Nov&nbsp;25<br>2026</th><th scope="col">Nov&nbsp;24<br>2026</th><th scope="col">Nov&nbsp;23<br>2026</th></tr></thead><tbody><tr><td align="center">6</td><td align="center">4</td><td align="center">1</td><td align="center">7</td><td align="center">3</td></tr></tbody></table>
 </details>
-<details><summary>21 Nov 2026 to 17 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;21<br>2026</th><th scope="col">Nov&nbsp;20<br>2026</th><th scope="col">Nov&nbsp;19<br>2026</th><th scope="col">Nov&nbsp;18<br>2026</th><th scope="col">Nov&nbsp;17<br>2026</th></tr></thead><tbody><tr><td align="center">2</td><td align="center">3</td><td align="center">4</td><td align="center">3</td><td align="center">2</td></tr></tbody></table>
+<details><summary>22 Nov 2026 to 18 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;22<br>2026</th><th scope="col">Nov&nbsp;21<br>2026</th><th scope="col">Nov&nbsp;20<br>2026</th><th scope="col">Nov&nbsp;19<br>2026</th><th scope="col">Nov&nbsp;18<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">2</td><td align="center">3</td><td align="center">4</td><td align="center">3</td></tr></tbody></table>
 </details>
-<details><summary>16 Nov 2026 to 14 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;16<br>2026</th><th scope="col">Nov&nbsp;15<br>2026</th><th scope="col">Nov&nbsp;14<br>2026</th></tr></thead><tbody><tr><td align="center">4</td><td align="center">3</td><td align="center">4</td></tr></tbody></table>
+<details><summary>17 Nov 2026 to 15 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;17<br>2026</th><th scope="col">Nov&nbsp;16<br>2026</th><th scope="col">Nov&nbsp;15<br>2026</th></tr></thead><tbody><tr><td align="center">2</td><td align="center">4</td><td align="center">3</td></tr></tbody></table>
 </details>
 </details>
 <details><summary>2026 totals by contribution type</summary>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-types.png?v=0909e0ab78358a46d95843220e3bd244"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-types.png?v=f871b0a066ba3bf68ed7d24c2a254266" width="100%" alt="Commits: 999, Pull requests: 0, Reviews: 0, Issues opened: 0, Repos created: 9"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-types.png?v=ff7a126519a89ca345ec54024cf5b41c"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-types.png?v=d91d479ac3329c5cbc80f90872d75866" width="100%" alt="Commits: 1,002, Pull requests: 1, Reviews: 0, Issues opened: 0, Repos created: 9"></picture>
 </details>
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/language-and-streak.png?v=4c1cd7e4930595e23c1fee065019551b"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/language-and-streak.png?v=65f7283bdb302cbb27aaf5b8815c20ab" width="100%" alt="Language mix and recent contribution streak"></picture> Exact language usage</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/language-and-streak.png?v=3611a3820be490a393cad307bca5f635"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/language-and-streak.png?v=020774d19163b6cb9af5e39a8944d6ad" width="100%" alt="Language mix and recent contribution streak"></picture> Exact language usage</summary>
 
 | Language | Bytes | Bits | Share |
 | --- | ---: | ---: | ---: |
@@ -59,46 +59,46 @@
 <table>
 <tr>
 <td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-188afa234832e356.png?v=aca3735a90caa8f1a4fc5edcae8d7833"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-188afa234832e356.png?v=b3d542f94b6581516fdaf7fa1d3105c3" width="100%" alt="Spark · Android mobile server"></picture> Project details</summary>
-<p>Run an Ubuntu virtual machine inside an Android app. Choose a Linux console, add Docker, or try the full stack with Dokploy. The offline APK carries its own installation media. Android stays installed and the virtual disk stays in Spark’s private storage.</p>
-<p>Java (193,742 bytes), Python (74,619 bytes), PowerShell (4,033 bytes), JavaScript (3,373 bytes)</p>
-<p><a href="https://github.com/jaykakarla-dev/andriod-mobile-server-app">View source on GitHub</a></p></details></td>
-<td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-320f9e8abcf2bfd1.png?v=76709a0a342007b6799877ff34bf634c"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-320f9e8abcf2bfd1.png?v=74b8baf07c1faf78fa45a933b1aea079" width="100%" alt="Campus Atlas | Multi-School ERP"></picture> Project details</summary>
-<p>Campus Atlas is a multi-school ERP by jaykakarla at Falconova.com. It connects a SaaS admin panel, role-based school panels and public school websites with native Android apps for families, staff and drivers. Schools can manage admissions, fees, exams, attendance, live bus GPS and reports through a shared API, MariaDB and a…</p>
-<p>TypeScript (1,571,237 bytes), Java (75,602 bytes), Python (58,586 bytes), CSS (31,080 bytes), C# (20,010 bytes), JavaScript (10,118 bytes), HTML (820 bytes), PowerShell (316 bytes)</p>
-<p><a href="https://github.com/jaykakarla-dev/Multi---School---Management-System-By-Jay.Kakarla">View source on GitHub</a></p></details></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-b9f17d538648b0e9.png?v=58a3b9b71f7b05ad19de1aeade0852f0"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-b9f17d538648b0e9.png?v=32b9a629ae2cfc88814de10677f1abf4" width="100%" alt="Falconova Sales CRM"></picture> Project details</summary>
-<p>Sales CRM based on Perfex CRM and CodeIgniter. Original vendor copyright notices and licensing continue to apply.</p>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-b9f17d538648b0e9.png?v=d099615f566d9e7d4b21671e753a8af1"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-b9f17d538648b0e9.png?v=a7b739c966bd0deab252942617cbdb39" width="100%" alt="Falconova Sales CRM"></picture> Project details</summary>
+<p>Try the live ERP demo · Access by role · Sign-ins and document views · Sales walkthrough</p>
 <p>PHP (21,466,792 bytes), JavaScript (10,525,522 bytes), CSS (930,743 bytes), HTML (75,683 bytes), Vue (37,030 bytes), Kotlin (19,505 bytes), Hack (6,376 bytes), SCSS (5,008 bytes), Less (4,477 bytes), Dockerfile (1,886 bytes)</p>
 <p><a href="https://github.com/jaykakarla-dev/IT-sloutions-_ERP">View source on GitHub</a></p></details></td>
 <td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-74c4ec2cbc57faa6.png?v=faffd50a3495a655ce8d10c2711e5a6e"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-74c4ec2cbc57faa6.png?v=e3ea3f85e45962e1ecf1717248767987" width="100%" alt="Theme-Changing Portfolio"></picture> Project details</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-baa86de926c44f0d.png?v=6e1f36b23bcdd0b1ccbe32e3b073c486"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-baa86de926c44f0d.png?v=9088cc7cdabdfc5dbe617a7cd7394fbf" width="100%" alt="Kineta Storefront"></picture> Project details</summary>
+<p>Try the storefront · Browse products · Pricing example · Architecture · Run locally · Safety · Customization · Roadmap</p>
+<p>TypeScript (452,769 bytes), Python (5,907 bytes), CSS (3,607 bytes), JavaScript (846 bytes), HTML (823 bytes)</p>
+<p><a href="https://github.com/jaykakarla-dev/kineta-storefront">View source on GitHub</a></p></details></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><details>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-320f9e8abcf2bfd1.png?v=6a7e09a8dcf7eb57bd55f4faa6c84c5c"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-320f9e8abcf2bfd1.png?v=64bafb583a127e286430b0259570e8a2" width="100%" alt="Campus Atlas | Multi-School ERP"></picture> Project details</summary>
+<p>Try the interactive tour · Platform homepage · School websites · Demo campus</p>
+<p>TypeScript (1,571,237 bytes), Java (75,602 bytes), Python (58,586 bytes), CSS (31,080 bytes), C# (20,010 bytes), JavaScript (10,118 bytes), HTML (820 bytes), PowerShell (316 bytes)</p>
+<p><a href="https://github.com/jaykakarla-dev/Multi---School---Management-System-By-Jay.Kakarla">View source on GitHub</a></p></details></td>
+<td width="50%" valign="top"><details>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-188afa234832e356.png?v=fdb8e875b70e8d53b978da75c6e12278"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-188afa234832e356.png?v=77e27d03187addc2fd820666ae355231" width="100%" alt="Spark · Android mobile server"></picture> Project details</summary>
+<p>Run an Ubuntu virtual machine inside an Android app. Choose a Linux console, add Docker, or try the full stack with Dokploy. The offline APK carries its own installation media. Android stays installed and the virtual disk stays in Spark’s private storage.</p>
+<p>Java (193,742 bytes), Python (74,619 bytes), PowerShell (4,033 bytes), JavaScript (3,373 bytes)</p>
+<p><a href="https://github.com/jaykakarla-dev/andriod-mobile-server-app">View source on GitHub</a></p></details></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><details>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-74c4ec2cbc57faa6.png?v=24b96ebf45a971285e8875b08699d58a"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-74c4ec2cbc57faa6.png?v=623b398faf68a6ad7e687045090ced45" width="100%" alt="Theme-Changing Portfolio"></picture> Project details</summary>
 <p>Private theme-changing portfolio template adapted for Jay’s profile. The upstream template is preserved as third-party work.</p>
 <p>TypeScript (109,562 bytes), CSS (7,151 bytes), HTML (1,730 bytes)</p>
 <p><a href="https://github.com/jaykakarla-dev/theme-changing-portfolio">View source on GitHub</a></p></details></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-86bc5ab84bb65b41.png?v=2d48f91aefa9c846a19ff38000c74b40"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-86bc5ab84bb65b41.png?v=a947fd2739204da965311c3157faee4e" width="100%" alt="Video Portfolio"></picture> Project details</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-86bc5ab84bb65b41.png?v=36b0bcd8c1cd52dd9dc7e07dcd43dced"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-86bc5ab84bb65b41.png?v=d4dbd086c9ed02cd0891aa3bd4444bd8" width="100%" alt="Video Portfolio"></picture> Project details</summary>
 <p>Private video portfolio template adapted for Jay’s profile. The upstream template is preserved as third-party work.</p>
 <p>JavaScript (16,788 bytes), CSS (3,688 bytes), HTML (429 bytes)</p>
 <p><a href="https://github.com/jaykakarla-dev/video-portfolio">View source on GitHub</a></p></details></td>
-<td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-5c31e7023aae94e3.png?v=5c6845c62b0da416652a13beeecdb4d6"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-5c31e7023aae94e3.png?v=d2c2806715e69b55557a80caef5e3231" width="100%" alt="Icon Marketplace"></picture> Project details</summary>
-<p>A searchable Lucide icon catalog with individual and bundled downloads.</p>
-<p>JavaScript (159,684 bytes), HTML (53,156 bytes), CSS (47,252 bytes)</p>
-<p><a href="https://github.com/jaykakarla-dev/icon-marketplace">View source on GitHub</a></p></details></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-baa86de926c44f0d.png?v=0b93983fc72e8b3603d9caba5ee0bf07"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-baa86de926c44f0d.png?v=18ae9c2a97515063d6f0f253cfbb497d" width="100%" alt="KINETA Storefront"></picture> Project details</summary>
-<p>Full-stack e-commerce storefront with Express 5 REST API, SQLite database (node:sqlite), React 19 + Vite 6 + Tailwind CSS v4 + Framer Motion frontend, and verified demo login.</p>
-<p>TypeScript (452,769 bytes), Python (5,907 bytes), CSS (3,607 bytes), JavaScript (846 bytes), HTML (823 bytes)</p>
-<p><a href="https://github.com/jaykakarla-dev/kineta-storefront">View source on GitHub</a></p></details></td>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-5c31e7023aae94e3.png?v=e3d9e9e908eb021a9fe3d4c46da0c427"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-5c31e7023aae94e3.png?v=216c0b21dc67cb74e69a39b9ff5cd935" width="100%" alt="Icon Marketplace"></picture> Project details</summary>
+<p>A searchable Lucide icon catalog with individual and bundled downloads.</p>
+<p>JavaScript (159,684 bytes), HTML (53,156 bytes), CSS (47,252 bytes)</p>
+<p><a href="https://github.com/jaykakarla-dev/icon-marketplace">View source on GitHub</a></p></details></td>
 <td width="50%" valign="top"><details>
 <summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/repo-5e17cb990223b41c.png?v=a1df3f3600f740309587f7e7632b8fc3"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/repo-5e17cb990223b41c.png?v=92198d4f71463cbc771869b2f47d7189" width="100%" alt="Developer profile"></picture> Project details</summary>
 <p>The portfolio, public activity and code behind this page.</p>
