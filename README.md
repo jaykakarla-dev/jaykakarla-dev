@@ -1,27 +1,27 @@
-<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/jay-cover.png?v=096c3b99a78438761a050fb88da91417"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/jay-cover.png?v=7f96ef254b01aced304a48e61e5cd68f" width="100%" alt="Jay Kakarla — Full-stack Developer. I build business software at Falconova Solutions, from sales and billing systems to tools that automate everyday work."></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/jay-cover.png?v=fb858be1ac241880d3e2f85d064d530e"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/jay-cover.png?v=f51c068365c5d861c8c577e7b228fd34" width="100%" alt="Jay Kakarla — Full-stack Developer. I build business software at Falconova Solutions, from sales and billing systems to tools that automate everyday work."></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/contribution-calendar.png?v=391b728699707660f863acd799d83eac"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/contribution-calendar.png?v=56eeefc37e4faf204820b955b5eb1c24" width="100%" alt="Contribution map for 2026, 1,041 contributions"></picture></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/contribution-calendar.png?v=227d3164eeeff03385b5715f622dc9db"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/contribution-calendar.png?v=ac8f1e1de4a359dbaff85a402c164796" width="100%" alt="Contribution map for 2026, 1,044 contributions"></picture></p>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-pulse.png?v=0bbe64e8f32a938e155be439b63dbe87"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-pulse.png?v=cead554bca4dc70305f2cd0c0de9010e" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/activity-pulse.png?v=289c9a543498eb71460de52ecf635d2d"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/activity-pulse.png?v=ec1b6820a3f0d1b4ab6339fe6cdfff07" width="100%" alt="Daily contributions over the last 30 days"></picture> Daily activity details</summary>
 
 <p>Contributions per active day · UTC · newest first</p>
-<table><thead><tr><th scope="col">Dec&nbsp;14<br>2026</th><th scope="col">Dec&nbsp;13<br>2026</th><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th><th scope="col">Dec&nbsp;9<br>2026</th></tr></thead><tbody><tr><td align="center">21</td><td align="center">24</td><td align="center">14</td><td align="center">16</td><td align="center">5</td></tr></tbody></table>
+<table><thead><tr><th scope="col">Dec&nbsp;15<br>2026</th><th scope="col">Dec&nbsp;14<br>2026</th><th scope="col">Dec&nbsp;13<br>2026</th><th scope="col">Dec&nbsp;11<br>2026</th><th scope="col">Dec&nbsp;10<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">21</td><td align="center">24</td><td align="center">14</td><td align="center">16</td></tr></tbody></table>
 <details><summary>Earlier active dates (23)</summary>
-<details><summary>08 Dec 2026 to 04 Dec 2026</summary>
-<table><thead><tr><th scope="col">Dec&nbsp;8<br>2026</th><th scope="col">Dec&nbsp;7<br>2026</th><th scope="col">Dec&nbsp;6<br>2026</th><th scope="col">Dec&nbsp;5<br>2026</th><th scope="col">Dec&nbsp;4<br>2026</th></tr></thead><tbody><tr><td align="center">5</td><td align="center">2</td><td align="center">5</td><td align="center">18</td><td align="center">7</td></tr></tbody></table>
+<details><summary>09 Dec 2026 to 05 Dec 2026</summary>
+<table><thead><tr><th scope="col">Dec&nbsp;9<br>2026</th><th scope="col">Dec&nbsp;8<br>2026</th><th scope="col">Dec&nbsp;7<br>2026</th><th scope="col">Dec&nbsp;6<br>2026</th><th scope="col">Dec&nbsp;5<br>2026</th></tr></thead><tbody><tr><td align="center">5</td><td align="center">5</td><td align="center">2</td><td align="center">5</td><td align="center">18</td></tr></tbody></table>
 </details>
-<details><summary>03 Dec 2026 to 29 Nov 2026</summary>
-<table><thead><tr><th scope="col">Dec&nbsp;3<br>2026</th><th scope="col">Dec&nbsp;2<br>2026</th><th scope="col">Dec&nbsp;1<br>2026</th><th scope="col">Nov&nbsp;30<br>2026</th><th scope="col">Nov&nbsp;29<br>2026</th></tr></thead><tbody><tr><td align="center">4</td><td align="center">4</td><td align="center">2</td><td align="center">1</td><td align="center">3</td></tr></tbody></table>
+<details><summary>04 Dec 2026 to 30 Nov 2026</summary>
+<table><thead><tr><th scope="col">Dec&nbsp;4<br>2026</th><th scope="col">Dec&nbsp;3<br>2026</th><th scope="col">Dec&nbsp;2<br>2026</th><th scope="col">Dec&nbsp;1<br>2026</th><th scope="col">Nov&nbsp;30<br>2026</th></tr></thead><tbody><tr><td align="center">7</td><td align="center">4</td><td align="center">4</td><td align="center">2</td><td align="center">1</td></tr></tbody></table>
 </details>
-<details><summary>27 Nov 2026 to 23 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;27<br>2026</th><th scope="col">Nov&nbsp;26<br>2026</th><th scope="col">Nov&nbsp;25<br>2026</th><th scope="col">Nov&nbsp;24<br>2026</th><th scope="col">Nov&nbsp;23<br>2026</th></tr></thead><tbody><tr><td align="center">6</td><td align="center">4</td><td align="center">1</td><td align="center">7</td><td align="center">3</td></tr></tbody></table>
+<details><summary>29 Nov 2026 to 24 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;29<br>2026</th><th scope="col">Nov&nbsp;27<br>2026</th><th scope="col">Nov&nbsp;26<br>2026</th><th scope="col">Nov&nbsp;25<br>2026</th><th scope="col">Nov&nbsp;24<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">6</td><td align="center">4</td><td align="center">1</td><td align="center">7</td></tr></tbody></table>
 </details>
-<details><summary>22 Nov 2026 to 18 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;22<br>2026</th><th scope="col">Nov&nbsp;21<br>2026</th><th scope="col">Nov&nbsp;20<br>2026</th><th scope="col">Nov&nbsp;19<br>2026</th><th scope="col">Nov&nbsp;18<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">2</td><td align="center">3</td><td align="center">4</td><td align="center">3</td></tr></tbody></table>
+<details><summary>23 Nov 2026 to 19 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;23<br>2026</th><th scope="col">Nov&nbsp;22<br>2026</th><th scope="col">Nov&nbsp;21<br>2026</th><th scope="col">Nov&nbsp;20<br>2026</th><th scope="col">Nov&nbsp;19<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">3</td><td align="center">2</td><td align="center">3</td><td align="center">4</td></tr></tbody></table>
 </details>
-<details><summary>17 Nov 2026 to 15 Nov 2026</summary>
-<table><thead><tr><th scope="col">Nov&nbsp;17<br>2026</th><th scope="col">Nov&nbsp;16<br>2026</th><th scope="col">Nov&nbsp;15<br>2026</th></tr></thead><tbody><tr><td align="center">2</td><td align="center">4</td><td align="center">3</td></tr></tbody></table>
+<details><summary>18 Nov 2026 to 16 Nov 2026</summary>
+<table><thead><tr><th scope="col">Nov&nbsp;18<br>2026</th><th scope="col">Nov&nbsp;17<br>2026</th><th scope="col">Nov&nbsp;16<br>2026</th></tr></thead><tbody><tr><td align="center">3</td><td align="center">2</td><td align="center">4</td></tr></tbody></table>
 </details>
 </details>
 <details><summary>2026 totals by contribution type</summary>
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/language-and-streak.png?v=d90fda6ff2d30b79c3ab9c69cac25479"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/language-and-streak.png?v=76ca8e42d5f1e400be2c626f2d7f6587" width="100%" alt="Language mix and recent contribution streak"></picture> Exact language usage</summary>
+<summary><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/light/language-and-streak.png?v=42675209f1bbc33d5b18a6169f1284b1"><img src="https://raw.githubusercontent.com/jaykakarla-dev/jaykakarla-dev/main/docs/assets/readme/language-and-streak.png?v=4d9768509e0918fffa3ef14e347c7140" width="100%" alt="Language mix and recent contribution streak"></picture> Exact language usage</summary>
 
 | Language | Bytes | Bits | Share |
 | --- | ---: | ---: | ---: |
